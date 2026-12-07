@@ -46,10 +46,10 @@ Employee attrition is costly: it raises hiring and training expenses and disrupt
 ## Screenshots
 
 ### Macro Buttons
-![Macro buttons](screenshots/08-macro-buttons.png)
+![Macro buttons](https://github.com/Simran29-hue/HR-Attrition-Analytics-Excel/tree/main/HR-Attrition-Analytics-Excel/screenshots/[08-macro-buttons.png](https://github.com/Simran29-hue/HR-Attrition-Analytics-Excel/blob/main/HR-Attrition-Analytics-Excel/Screenshots/08-macro-buttons.png))
 
 ### VBA Macros
-![VBA macros](screenshots/07-vba-macro-code.png)
+![VBA macros](https://github.com/Simran29-hue/HR-Attrition-Analytics-Excel/tree/main/screenshots/[07-vba-macro-code.png](https://github.com/Simran29-hue/HR-Attrition-Analytics-Excel/blob/main/HR-Attrition-Analytics-Excel/Screenshots/07-vba-macro-code.png))
 
 ### Attrition by department
 ![Attrition by department](screenshots/01-attrition-by-department.png)
