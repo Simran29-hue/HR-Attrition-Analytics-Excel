@@ -18,7 +18,7 @@ Employee attrition is costly: it raises hiring and training expenses and disrupt
 
 - **Excel:** data cleaning, pivot tables, conditional formatting
 - **Power Query:** data transformation
-- **Power Pivot (DAX):** 9 measures
+- **Power Pivot (DAX):** 6 measures
 - **VBA:** 3 macros to automate recurring reporting steps
 
 ## Approach
