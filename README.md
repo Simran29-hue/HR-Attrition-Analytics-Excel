@@ -31,17 +31,17 @@ Employee attrition is costly: it raises hiring and training expenses and disrupt
 
 ## Key Findings
 
-- The overall attrition rate is **[X]%** ([X] of 1,470 employees left).
-- **[Department/Role]** has the highest attrition at **[X]%**.
-- Employees working **overtime** left at **[X]%**, compared with **[X]%** for those who did not.
-- Attrition is highest in the **[X]-year tenure band** at **[X]%**.
-- **[Age group / income band]** shows the highest risk at **[X]%**.
+- The overall attrition rate is 16.12% (237 of 1,470 employees left).
+- **Sales Department** has the highest departmental attrition at **20.63%**. Among individual job roles, **Sales Representatives** have the highest attrition at **39.76%**.
+- Employees working **overtime** left at **30.53%**, compared with **10.44%** for those who did not.
+- Attrition is highest in the **0–2 years tenure band** at **29.82%**.
+- Employees aged **18–25** show the highest age-group attrition at **35.77%**. The **Low Salary** band also has a high attrition rate of **28.61%**.
 
 ## Recommendations
 
-1. [Example: Review overtime policies for the roles with the highest attrition.]
-2. [Example: Add retention check-ins for employees in their first X years.]
-3. [Example: Look at pay and satisfaction in the highest-attrition role.]
+1. Review overtime policies, especially in departments and roles with high attrition, to reduce employee burnout.
+2. Introduce retention check-ins, mentoring and career development programmes for employees in their first **2 years**.
+3. Investigate compensation, job satisfaction and career growth opportunities for **Sales Representatives**, who have the highest role-based attrition at **39.76%**.
 
 ## Screenshots
 
@@ -83,4 +83,4 @@ Data cleaning • Power Query • Pivot tables • DAX • VBA automation • Bu
 ## Author
 
 **Simran Kumari Singh**
-[LinkedIn link] | [GitHub profile link] | simrank.singh82@gmail.com
+https://www.linkedin.com/in/simran-kumari-singh-029n02y | https://github.com/Simran29-hue | simrank.singh82@gmail.com / umanshi29@gmail.com
